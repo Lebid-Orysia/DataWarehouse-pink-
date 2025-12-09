@@ -528,6 +528,10 @@ main {
   color: var(--text--primary);
 }
 
+.footer__nav-list-item a:hover{
+  color: #8A40EE;
+}
+
 .footer__nav-media h3 {
   font-family: var(--font-primary);
   font-weight: 600;
